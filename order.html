@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Order Kenkey | Kenkey House</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍲 KENKEY HOUSE 👑</h1>
+    <p>Thank you for choosing us! ❤️</p>
+
+    <nav>
+        <a href="index.html">Home 🏠</a>
+    </nav>
+</header>
+
+<section class="order-container">
+
+    <h2>🛒 PLACE YOUR ORDER</h2>
+
+    <p>Fill in your details below to order.</p>
+
+    <form id="orderForm">
+
+        <h3>👤 Customer Information</h3>
+
+        <label>Full Name</label>
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required
+        >
+
+        <label>Phone Number</label>
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Enter your phone number"
+            required
+        >
+
+        <label>Delivery Address</label>
+        <textarea
+            id="address"
+            placeholder="Where should we deliver your food?"
+            required
+        ></textarea>
+
+        <hr>
+
+        <h3>🍲 Choose Your Kenkey</h3>
+
+        <label>Select Kenkey</label>
+
+        <select id="product" required>
+
+            <option value="">Choose your favourite</option>
+
+            <option value="Ga Kenkey" data-price="10">
+                Ga Kenkey - GH₵10
+            </option>
+
+            <option value="Fante Kenkey" data-price="12">
+                Fante Kenkey - GH₵12
+            </option>
+
+            <option value="Small Kenkey" data-price="8">
+                Small Kenkey - GH₵8
+            </option>
+
+            <option value="Kenkey and Fish" data-price="25">
+                Kenkey and Fish - GH₵25
+            </option>
+
+            <option value="Kenkey and Shito" data-price="15">
+                Kenkey and Shito - GH₵15
+            </option>
+
+            <option value="Kenkey and Eggs" data-price="20">
+                Kenkey and Eggs - GH₵20
+            </option>
+
+            <option value="Special Kenkey" data-price="30">
+                Special Kenkey - GH₵30
+            </option>
+
+            <option value="Family Kenkey Pack" data-price="45">
+                Family Kenkey Pack - GH₵45
+            </option>
+
+        </select>
+
+        <label>Quantity</label>
+
+        <input
+            type="number"
+            id="quantity"
+            min="1"
+            value="1"
+            required
+        >
+
+        <hr>
+
+        <h3>🌶️ Extra Items</h3>
+
+        <label class="extra">
+            <input type="checkbox" class="extra-item"
+            value="5" data-name="Extra Shito">
+            Extra Shito - GH₵5
+        </label>
+
+        <label class="extra">
+            <input type="checkbox" class="extra-item"
+            value="10" data-name="Extra Fish">
+            Extra Fish - GH₵10
+        </label>
+
+        <label class="extra">
+            <input type="checkbox" class="extra-item"
+            value="5" data-name="Egg">
+            Extra Egg - GH₵5
+        </label>
+
+        <label class="extra">
+            <input type="checkbox" class="extra-item"
+            value="3" data-name="Pepper">
+            Extra Pepper - GH₵3
+        </label>
+
+        <hr>
+
+        <h3>💰 ORDER SUMMARY</h3>
+
+        <div class="total-box">
+            <h2 id="total">Total: GH₵0</h2>
+        </div>
+
+        <button type="submit">
+            Send Order to WhatsApp 📲
+        </button>
+
+    </form>
+
+    <p class="back">
+        <a href="index.html">⬅ Back to Homepage</a>
+    </p>
+
+</section>
+
+<footer>
+    <h3>🍲 KENKEY HOUSE</h3>
+    <p>Thank you for supporting our business! ❤️</p>
+    <p>Made in Ghana 🇬🇭</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

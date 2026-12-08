@@ -1,0 +1,157 @@
+
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #fffbea;}
+
+
+
+
+header {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;}
+
+
+
+.hero {
+    background-color: lightyellow;
+    text-align: center;
+    padding: 40px;}
+
+
+.hero h2 {
+    color: green;
+    font-size: 30px;}
+
+
+/* BUTTON */
+
+.btn {
+    background-color: orange;
+    color: black;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;}
+
+
+
+.menu {
+    text-align: center;
+    padding: 20px;}
+
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;}
+
+
+.product {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid lightgray;
+    text-align: center;
+    border-radius: 10px;}
+
+
+.product h3 {
+    color: green;}
+
+
+.food-icon {
+    font-size: 40px;}
+
+
+
+
+.features {
+    background-color: lightgreen;
+    text-align: center;
+    padding: 20px;}
+
+
+
+
+.about {
+    background-color: white;
+    text-align: center;
+    padding: 25px;}
+
+
+
+
+.contact {
+    background-color: lightyellow;
+    text-align: center;
+    padding: 25px;}
+
+
+
+
+.order-container {
+    background-color: white;
+    width: 85%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;}
+
+
+label {
+    display: block;
+    margin-top: 15px;}
+
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;}
+
+
+.extra input {
+    width: auto;}
+
+
+
+.total-box {
+    background-color: lightgreen;
+    text-align: center;
+    padding: 10px;}
+
+
+
+button {
+    background-color: green;
+    color: white;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    margin-top: 15px;}
+
+
+
+
+footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;}
+
+
+@media (max-width: 600px) {
+
+    .products {
+        grid-template-columns: 1fr;}
+    }
+
+
